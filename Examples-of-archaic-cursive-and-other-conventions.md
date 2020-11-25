@@ -2,6 +2,8 @@
 
 Look for "fs" in things like the abbreviation for Massachusetts (eg: "Mafs"). Replace with "Massachusetts" in the spreadsheet.
 
+Note: Transcribers may also interpret this as "ps" in some cases.
+
 See: https://en.wikipedia.org/wiki/Long_s
 
 ## Ditto marks
