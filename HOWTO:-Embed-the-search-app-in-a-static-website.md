@@ -9,8 +9,8 @@ This means that all of the source code lives in JavaScript and CSS files referen
 ## PHP
 
 See: 
-* https://davisonpro.dev/an-advanced-guide-on-how-to-setup-a-react-and-php/ 
-* https://github.com/Davisonpro/php-react-setup
+* tutorial: https://davisonpro.dev/an-advanced-guide-on-how-to-setup-a-react-and-php/ 
+* source code: https://github.com/Davisonpro/php-react-setup
 
 Example:
 ```php
