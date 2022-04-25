@@ -2,7 +2,7 @@
 
 The [/build](https://github.com/Green-Wood-Cemetery/burial-registry-search/tree/master/build) folder contains a precompiled version of the search application that can be added to a website as a static page or integrated with a PHP website by virtue of client-side rendering. 
 
-This means that all of the source code lives in JavaScript files referenced in [a single HTML file](https://github.com/Green-Wood-Cemetery/burial-registry-search/blob/master/build/index.html) that initializes the search application.
+This means that all of the source code lives in JavaScript and CSS files referenced in [a single HTML file](https://github.com/Green-Wood-Cemetery/burial-registry-search/blob/master/build/index.html) that initializes the search application.
 
 # Example
 
