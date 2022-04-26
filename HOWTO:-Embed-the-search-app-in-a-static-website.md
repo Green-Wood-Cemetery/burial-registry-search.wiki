@@ -4,7 +4,7 @@ The [/build](https://github.com/Green-Wood-Cemetery/burial-registry-search/tree/
 
 This means that all of the source code lives in JavaScript and CSS files referenced in [a single HTML file](https://github.com/Green-Wood-Cemetery/burial-registry-search/blob/master/build/index.html) that initializes the search application.
 
-# Example
+# Examples
 
 ## PHP
 
@@ -34,3 +34,13 @@ Example:
   </body>
 </html>
 ```
+
+# Rebuilding the app
+
+If you update or modify any of the files in the /src or /public folder you'll want to rebuild the static assets in the /build folder.
+
+To rebuild the application:
+
+* install node
+* install npm
+* run `npm run build`
