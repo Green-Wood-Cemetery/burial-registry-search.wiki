@@ -37,10 +37,12 @@ Example:
 
 # Rebuilding the app
 
-If you update or modify any of the files in the /src or /public folder you'll want to rebuild the static assets in the /build folder.
+If you update or modify any of the files in the /src or /public folder you'll need to rebuild the static assets in the /build folder.
 
 To rebuild the application:
 
 * install node
 * install npm
+* run `npm install`
 * run `npm run build`
+* run `npm run start` to test locally
