@@ -41,8 +41,7 @@ If you update or modify any of the files in the /src or /public folder you'll ne
 
 To rebuild the application:
 
-* install node
-* install npm
+* install node & npm ([installing nodejs and npm on a mac using homebrew](https://medium.com/@hayasnc/how-to-install-nodejs-and-npm-on-mac-using-homebrew-b33780287d8f))
 * run `npm install`
 * run `npm run build`
 * run `npm run start` to test locally
